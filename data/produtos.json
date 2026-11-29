@@ -2907,7 +2907,7 @@
   "dia": "2026-11-26",
   "posicao": 0,
   "produto": "Vinho Tinto Chileno Lauca Carmenere 2021",
-  "unidades": 7,
+  "unidades": 10,
   "sku": "5001_sw",
   "fonte": "relatorio"
  },
@@ -2915,7 +2915,7 @@
   "dia": "2026-11-26",
   "posicao": 0,
   "produto": "Vinho Branco Chileno Lauca Sauvignon Blanc 2022",
-  "unidades": 8,
+  "unidades": 11,
   "sku": "5002_sw",
   "fonte": "relatorio"
  },
@@ -3338,6 +3338,30 @@
  {
   "dia": "2026-11-29",
   "posicao": 0,
+  "produto": "Vinho Tinto Anduco Malbec",
+  "unidades": 1,
+  "sku": "1000_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Branco Anduco Chardonnay",
+  "unidades": 1,
+  "sku": "1002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Branco Anduco Torrontés",
+  "unidades": 1,
+  "sku": "1004_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
   "produto": "Espumante Buffon Ciao Brut Rosé de Noir - Método Ancestral",
   "unidades": 1,
   "sku": "253_buffon",
@@ -3357,6 +3381,14 @@
   "produto": "Vinho Branco Martha's DOC DOURO 2020",
   "unidades": 20,
   "sku": "269",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Rosé Francês L'Opaline La Demoiselle Provence 2023",
+  "unidades": 3,
+  "sku": "3002_sw",
   "fonte": "relatorio"
  },
  {
