@@ -2,14 +2,6 @@
  {
   "dia": "2026-11-11",
   "posicao": 0,
-  "produto": "Vinho Branco Comte de Bernadotte Chablis 2023",
-  "unidades": 31,
-  "sku": "3003_sw",
-  "fonte": "relatorio"
- },
- {
-  "dia": "2026-11-11",
-  "posicao": 0,
   "produto": "Vinho Tinto Ariete Supertoscano IGT 2015",
   "unidades": 3,
   "sku": "349",
@@ -906,6 +898,14 @@
  {
   "dia": "2026-11-10",
   "posicao": 0,
+  "produto": "Vinho Branco Comte de Bernadotte Chablis 2023",
+  "unidades": 8,
+  "sku": "3003_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-10",
+  "posicao": 0,
   "produto": "Vinho Tinto 5 Oros Crianza 2021",
   "unidades": 2,
   "sku": "422",
@@ -1037,6 +1037,14 @@
   "produto": "Vinho Tinto Nancul Reserve Elegant Shiraz 2020",
   "unidades": 14,
   "sku": "285_lusitano",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-11",
+  "posicao": 0,
+  "produto": "Vinho Branco Comte de Bernadotte Chablis 2023",
+  "unidades": 31,
+  "sku": "3003_sw",
   "fonte": "relatorio"
  },
  {
@@ -1269,6 +1277,14 @@
   "produto": "Vinho Rosé Vignes DOC (Vignes D'OC)",
   "unidades": 1,
   "sku": "3001",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-13",
+  "posicao": 0,
+  "produto": "Vinho Branco Comte de Bernadotte Chablis 2023",
+  "unidades": 6,
+  "sku": "3003_sw",
   "fonte": "relatorio"
  },
  {
@@ -2106,6 +2122,14 @@
  {
   "dia": "2026-11-19",
   "posicao": 0,
+  "produto": "Vinho Branco Comte de Bernadotte Chablis 2023",
+  "unidades": 15,
+  "sku": "3003_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-19",
+  "posicao": 0,
   "produto": "Vinho Tinto Peccato Di Vino Cabernet Sauvignon D.O. Valle Central 2024",
   "unidades": 3,
   "sku": "410",
@@ -2131,7 +2155,7 @@
   "dia": "2026-11-19",
   "posicao": 0,
   "produto": "Vinho Tinto Peccato Di Vino Carménère D.O. Valle Central 2024",
-  "unidades": 3,
+  "unidades": 4,
   "sku": "419_ansic",
   "fonte": "relatorio"
  },
@@ -2242,8 +2266,56 @@
  {
   "dia": "2026-11-20",
   "posicao": 0,
-  "produto": "Vinho Branco Peccato Di Vino Pinot Grigio 2024",
+  "produto": "Vinho Tinto Anduco Malbec",
+  "unidades": 2,
+  "sku": "1000_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Tinto Huella Carménère",
+  "unidades": 2,
+  "sku": "2004",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Tinto Huella Cabernet Sauvignon",
+  "unidades": 2,
+  "sku": "2005",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Chardonnay D.O. Valle Central 2025",
+  "unidades": 18,
+  "sku": "411",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Rosé Peccato Di Vino D.O. Valle Central 2024",
   "unidades": 1,
+  "sku": "418_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Carménère D.O. Valle Central 2024",
+  "unidades": 18,
+  "sku": "419_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Pinot Grigio 2024",
+  "unidades": 3,
   "sku": "420",
   "fonte": "relatorio"
  },
@@ -2261,6 +2333,30 @@
   "produto": "Vinho Tinto 5 Oros Reserva 2018",
   "unidades": 1,
   "sku": "423",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Syrah",
+  "unidades": 2,
+  "sku": "5009",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Tinto Salentein Osado  Malbec",
+  "unidades": 1,
+  "sku": "876_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-20",
+  "posicao": 0,
+  "produto": "Vinho Branco Salentein Osado Malbec Blanco",
+  "unidades": 1,
+  "sku": "877",
   "fonte": "relatorio"
  },
  {
@@ -2306,6 +2402,14 @@
  {
   "dia": "2026-11-21",
   "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Carménère D.O. Valle Central 2024",
+  "unidades": 5,
+  "sku": "419_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-21",
+  "posicao": 0,
   "produto": "Vinho Branco Peccato Di Vino Pinot Grigio 2024",
   "unidades": 6,
   "sku": "420",
@@ -2322,9 +2426,977 @@
  {
   "dia": "2026-11-21",
   "posicao": 0,
+  "produto": "Vinho Tinto Salentein Osado  Malbec",
+  "unidades": 3,
+  "sku": "876_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-21",
+  "posicao": 0,
+  "produto": "Vinho Branco Salentein Osado Malbec Blanco",
+  "unidades": 3,
+  "sku": "877",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Tinto Campo Burgo Crianza 2021",
+  "unidades": 2,
+  "sku": "0424",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Tinto Flor do Alqueve Tejo 2022",
+  "unidades": 4,
+  "sku": "4000_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Cabernet Sauvignon D.O. Valle Central 2024",
+  "unidades": 6,
+  "sku": "410",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Chardonnay D.O. Valle Central 2025",
+  "unidades": 3,
+  "sku": "411",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Carménère D.O. Valle Central 2024",
+  "unidades": 4,
+  "sku": "419_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Pinot Grigio 2024",
+  "unidades": 3,
+  "sku": "420",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Branco Finca Santa Rosa Chardonnay",
+  "unidades": 1,
+  "sku": "424_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Carménère",
+  "unidades": 3,
+  "sku": "5004",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Pinot Noir",
+  "unidades": 1,
+  "sku": "5005",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-22",
+  "posicao": 0,
+  "produto": "Vinho Branco Comienzos Chardonnay 2024",
+  "unidades": 15,
+  "sku": "7794068001576",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-23",
+  "posicao": 0,
+  "produto": "Vinho Tinto Campo Burgo Crianza 2021",
+  "unidades": 14,
+  "sku": "0424",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-23",
+  "posicao": 0,
+  "produto": "Casa Scalecci Il Cavaliere DOC 2020",
+  "unidades": 4,
+  "sku": "358_WM",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Anduco Malbec",
+  "unidades": 1,
+  "sku": "1000_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Andeluna Ninety Plus '90+' Malbec",
+  "unidades": 2,
+  "sku": "1017_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Espumante Buffon Ciao Brut Branco - Método Ancestral",
+  "unidades": 2,
+  "sku": "126_buffon",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Espumante Buffon Ciao Prosecco - Método Ancestral",
+  "unidades": 2,
+  "sku": "177_ciao",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Espumante Buffon Ciao Brut Rosé de Noir - Método Ancestral",
+  "unidades": 2,
+  "sku": "253_buffon",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Arribas do Douro Superior 2022 1,5L - Caixa de Presente",
+  "unidades": 2,
+  "sku": "4052",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Cabernet Sauvignon D.O. Valle Central 2024",
+  "unidades": 2,
+  "sku": "410",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Rosé Peccato Di Vino D.O. Valle Central 2024",
+  "unidades": 1,
+  "sku": "418_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Carménère D.O. Valle Central 2024",
+  "unidades": 1,
+  "sku": "419_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Finca Santa Rosa Merlot",
+  "unidades": 1,
+  "sku": "426_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Finca Santa Rosa Carménère",
+  "unidades": 1,
+  "sku": "427_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Pinot Noir",
+  "unidades": 3,
+  "sku": "5005",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Branco Chileno Lauca Reserva Chardonnay",
+  "unidades": 3,
+  "sku": "5006",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Espumante Buffon Champenoise Branco Nature 100% Viognier",
+  "unidades": 1,
+  "sku": "56",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Branco Comienzos Chardonnay 2024",
+  "unidades": 1,
+  "sku": "7794068001576",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-24",
+  "posicao": 0,
+  "produto": "Vinho Tinto Salentein Osado  Malbec",
+  "unidades": 3,
+  "sku": "876_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Campo Burgo Crianza 2021",
+  "unidades": 22,
+  "sku": "0424",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Anduco Malbec",
+  "unidades": 13,
+  "sku": "1000_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Branco Anduco Chardonnay",
+  "unidades": 8,
+  "sku": "1002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Branco Anduco Torrontés",
+  "unidades": 2,
+  "sku": "1004_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Branco Quinta do Paral Reserva 2020",
+  "unidades": 1,
+  "sku": "121_lus",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Quinta do Paral Tinto Reserva 2020",
+  "unidades": 5,
+  "sku": "122",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Arribas do Douro Superior 2022 1,5L - Caixa de Presente",
+  "unidades": 2,
+  "sku": "4052",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto 5 Oros Reserva 2018",
+  "unidades": 1,
+  "sku": "423",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Branco Finca Santa Rosa Chardonnay",
+  "unidades": 1,
+  "sku": "424_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Finca Santa Rosa Merlot",
+  "unidades": 3,
+  "sku": "426_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Finca Santa Rosa Cabernet Sauvignon",
+  "unidades": 3,
+  "sku": "428",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Carménère",
+  "unidades": 3,
+  "sku": "5004",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Pinot Noir",
+  "unidades": 3,
+  "sku": "5005",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Branco Chileno Lauca Reserva Chardonnay",
+  "unidades": 2,
+  "sku": "5006",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Branco Comienzos Chardonnay 2024",
+  "unidades": 3,
+  "sku": "7794068001576",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Tinto Don Raul - La Giganta Reserva 2018",
+  "unidades": 2,
+  "sku": "7898663710106",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-25",
+  "posicao": 0,
+  "produto": "Vinho Branco Salentein Osado Malbec Blanco",
+  "unidades": 2,
+  "sku": "877",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Campo Burgo Crianza 2021",
+  "unidades": 10,
+  "sku": "0424",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Hacienda de Susar Rioja 2022",
+  "unidades": 4,
+  "sku": "0440",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Rosé Francês L'Opaline La Demoiselle Provence 2023",
+  "unidades": 5,
+  "sku": "3002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Branco Comte de Bernadotte Chablis 2023",
+  "unidades": 1,
+  "sku": "3003_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Cabernet Sauvignon D.O. Valle Central 2024",
+  "unidades": 1,
+  "sku": "410",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Sauvignon Blanc D.O. Valle Central 2025",
+  "unidades": 1,
+  "sku": "417_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Rosé Peccato Di Vino D.O. Valle Central 2024",
+  "unidades": 2,
+  "sku": "418_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Carménère D.O. Valle Central 2024",
+  "unidades": 1,
+  "sku": "419_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Pinot Grigio 2024",
+  "unidades": 3,
+  "sku": "420",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto 5 Oros Reserva 2018",
+  "unidades": 4,
+  "sku": "423",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Rosé Finca Santa Rosa",
+  "unidades": 1,
+  "sku": "425_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Finca Santa Rosa Merlot",
+  "unidades": 1,
+  "sku": "426_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Cabernet Sauvignon 2021",
+  "unidades": 2,
+  "sku": "5000",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Carmenere 2021",
+  "unidades": 7,
+  "sku": "5001_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Branco Chileno Lauca Sauvignon Blanc 2022",
+  "unidades": 8,
+  "sku": "5002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Gran Reserva Cabernet Sauvignon",
+  "unidades": 2,
+  "sku": "5014",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Branco Comienzos Chardonnay 2024",
+  "unidades": 21,
+  "sku": "7794068001576",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Zorzal Gran Terroir Malbec 2022",
+  "unidades": 3,
+  "sku": "7798148940908",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Zorzal Gran Terroir Pinot Noir 2020",
+  "unidades": 1,
+  "sku": "7798148940960",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Zorzal Gran Terroir Cabernet Franc 2023",
+  "unidades": 5,
+  "sku": "7798148943589",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Don Raul - La Giganta Reserva 2018",
+  "unidades": 6,
+  "sku": "7898663710106",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Salentein Osado  Malbec",
+  "unidades": 3,
+  "sku": "876_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Branco Salentein Osado Malbec Blanco",
+  "unidades": 2,
+  "sku": "877",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-26",
+  "posicao": 0,
+  "produto": "Vinho Tinto Cantarinha Red Blend",
+  "unidades": 21,
+  "sku": "905",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Cal y Canto Roble 2021",
+  "unidades": 2,
+  "sku": "0420",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Anduco Malbec",
+  "unidades": 3,
+  "sku": "1000_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Anduco Chardonnay",
+  "unidades": 19,
+  "sku": "1002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Anduco Torrontés",
+  "unidades": 3,
+  "sku": "1004_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Fonte Da Galega",
+  "unidades": 1,
+  "sku": "1019",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Frisante Buffon Brasilidades Bibiana 2026",
+  "unidades": 6,
+  "sku": "254_Buffon",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Rosé Francês L'Opaline La Demoiselle Provence 2023",
+  "unidades": 4,
+  "sku": "3002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Comte de Bernadotte Chablis 2023",
+  "unidades": 6,
+  "sku": "3003_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Villa Des Croix Sauvignon Blanc",
+  "unidades": 1,
+  "sku": "3004_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Holminhos 2019",
+  "unidades": 1,
+  "sku": "3005",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Cabernet Sauvignon D.O. Valle Central 2024",
+  "unidades": 2,
+  "sku": "410",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Chardonnay D.O. Valle Central 2025",
+  "unidades": 2,
+  "sku": "411",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Carménère D.O. Valle Central 2024",
+  "unidades": 3,
+  "sku": "419_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Finca Santa Rosa Chardonnay",
+  "unidades": 23,
+  "sku": "424_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Finca Santa Rosa Cabernet Sauvignon",
+  "unidades": 1,
+  "sku": "428",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Cabernet Sauvignon 2021",
+  "unidades": 13,
+  "sku": "5000",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Carmenere 2021",
+  "unidades": 6,
+  "sku": "5001_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Chileno Lauca Sauvignon Blanc 2022",
+  "unidades": 16,
+  "sku": "5002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Pinot Noir",
+  "unidades": 2,
+  "sku": "5005",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Gran Reserva Cabernet Sauvignon",
+  "unidades": 4,
+  "sku": "5014",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Comienzos Chardonnay 2024",
+  "unidades": 2,
+  "sku": "7794068001576",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Zorzal Gran Terroir Malbec 2022",
+  "unidades": 1,
+  "sku": "7798148940908",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Zorzal Gran Terroir Pinot Noir 2020",
+  "unidades": 1,
+  "sku": "7798148940960",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Zorzal Gran Terroir Cabernet Franc 2023",
+  "unidades": 2,
+  "sku": "7798148943589",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Espumante Buffon Champenoise Nature Rosé Pinot Noir e Riesling",
+  "unidades": 2,
+  "sku": "81",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Branco Salentein Osado Malbec Blanco",
+  "unidades": 2,
+  "sku": "877",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Vinho Tinto Cantarinha Red Blend",
+  "unidades": 26,
+  "sku": "905",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-27",
+  "posicao": 0,
+  "produto": "Espumante Buffon Moscatel Rosé",
+  "unidades": 12,
+  "sku": "buff20",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Rosé Nancul Reserve Elegant 2021",
+  "unidades": 6,
+  "sku": "236_lusitano",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Branco Martha's DOC DOURO 2020",
+  "unidades": 14,
+  "sku": "269",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Rosé Francês L'Opaline La Demoiselle Provence 2023",
+  "unidades": 6,
+  "sku": "3002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Cabernet Sauvignon D.O. Valle Central 2024",
+  "unidades": 5,
+  "sku": "410",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Chardonnay D.O. Valle Central 2025",
+  "unidades": 3,
+  "sku": "411",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Tinto Peccato Di Vino Carménère D.O. Valle Central 2024",
+  "unidades": 4,
+  "sku": "419_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Branco Peccato Di Vino Pinot Grigio 2024",
+  "unidades": 3,
+  "sku": "420",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Branco Finca Santa Rosa Chardonnay",
+  "unidades": 2,
+  "sku": "424_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Rosé Finca Santa Rosa",
+  "unidades": 2,
+  "sku": "425_ansic",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Cabernet Sauvignon 2021",
+  "unidades": 24,
+  "sku": "5000",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Carmenere 2021",
+  "unidades": 6,
+  "sku": "5001_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Branco Chileno Lauca Sauvignon Blanc 2022",
+  "unidades": 4,
+  "sku": "5002_sw",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
   "produto": "Vinho Branco Salentein Osado Malbec Blanco",
   "unidades": 1,
   "sku": "877",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-28",
+  "posicao": 0,
+  "produto": "Vinho Tinto Cantarinha Red Blend",
+  "unidades": 11,
+  "sku": "905",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Tinto Cal y Canto Roble 2021",
+  "unidades": 6,
+  "sku": "0420",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Espumante Buffon Ciao Brut Rosé de Noir - Método Ancestral",
+  "unidades": 1,
+  "sku": "253_buffon",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Frisante Buffon Brasilidades Bibiana 2026",
+  "unidades": 1,
+  "sku": "254_Buffon",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Branco Martha's DOC DOURO 2020",
+  "unidades": 20,
+  "sku": "269",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Cabernet Sauvignon",
+  "unidades": 2,
+  "sku": "5003",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Carménère",
+  "unidades": 2,
+  "sku": "5004",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Tinto Chileno Lauca Reserva Pinot Noir",
+  "unidades": 2,
+  "sku": "5005",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Tinto Cantarinha Red Blend",
+  "unidades": 4,
+  "sku": "905",
+  "fonte": "relatorio"
+ },
+ {
+  "dia": "2026-11-29",
+  "posicao": 0,
+  "produto": "Vinho Rosé Exótico Buffon Fragolino 100% Uva Isabel",
+  "unidades": 2,
+  "sku": "91_BUFFON",
   "fonte": "relatorio"
  }
 ]
